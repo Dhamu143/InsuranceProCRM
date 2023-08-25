@@ -25,7 +25,6 @@ server/.env
 # .env.development.local
 # .env.test.local
 # .env.production.local
-/.vscode
 
 npm-debug.log*
 yarn-debug.log*
@@ -34,3 +33,7 @@ yarn-error.log*
 # */.env
 # .env
 
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
